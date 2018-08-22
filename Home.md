@@ -4,6 +4,6 @@ Primary purpose is to manage multi-tiered repositories within the Pebbles MSE. C
 ## Getting Meta
 In your command prompt, navigate to where you plan to store the project, then run the following commands:
 * **npm install meta**
-* **git clone <pebbles-meta url>**
+* **git clone https://github.com/revabam/pebbles-meta.git**
 * **cd pebbles-meta**
 * **meta git pull**

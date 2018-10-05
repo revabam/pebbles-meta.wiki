@@ -1,6 +1,7 @@
 # Welcome to the Pipeline
 
-`version: 0.2
+```yaml
+version: 0.2
 phases:
   install:
     commands:
@@ -21,4 +22,5 @@ artifacts:
   files:
     - '**/*'
   discard-paths: yes
-  base-directory: 'dist'`
+  base-directory: 'dist'
+```
